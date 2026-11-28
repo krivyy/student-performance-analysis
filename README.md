@@ -25,6 +25,6 @@ Linear Regression was the best model (MAE 0.48, R² 0.73), followed by Random Fo
 - **scikit-learn** - the models, cross-validation and evaluation
 - **CSV files** - for the results
 
-To run: `pip install pandas numpy matplotlib scikit-learn jupyter`, then open the notebooks in Jupyter.
+To run: `py install pandas numpy matplotlib scikit-learn jupyter`, then open the notebooks in Jupyter.
 
 Sources are listed at the bottom of `diary.txt`.
