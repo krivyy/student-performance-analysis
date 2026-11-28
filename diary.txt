@@ -25,6 +25,40 @@ Week 2 and 3 – 19 October – 1 November 2026
 - Compared the results of both models.
 - Added a conclusion based on the analysis and model results.
 
+Week 4 and 5 – 2–15 November 2026
+
+- pushed the draft portfolio and started working on the final portfolio.
+- Organised the project into folders and split the work into separate notebooks.
+- Reworked the old data cleaning code from the draft into its own notebook.
+- Added a check for incorrect values and removed an exam score that was above 100.
+- Added a function for the cleaning steps.
+- Added a step to save the cleaned dataset so the other notebooks can use it.
+
+Week 6 – 16–22 November 2026
+
+- Reworked the old graphs and correlations from the draft into a new notebook for exploring the data.
+- Fixed small errors in the old code and updated some of the explanations.
+- Added a section looking at the categorical features and how they relate to exam scores.
+- Added a summary of what was found.
+- Reworked the Linear Regression model from the draft into its own notebook.
+- Added a function to evaluate the models so the same measures can be used for every model.
+- Added RMSE as another way to measure the model's errors.
+- Added a graph comparing the actual and predicted exam scores.
+- Added a step to save the model results so they can be compared with the other models later.
+
+Week 7 – 23–29 November 2026
+
+- Created a new notebook for the Decision Tree model.
+- Tested different tree depths using cross-validation to find the best depth and reduce overfitting.
+- Added a diagram showing the first few levels of the Decision Tree.
+- Created a new notebook for the Random Forest model.
+- Added a graph showing which features were most important to the Random Forest.
+- Created a final notebook comparing all three models.
+- Added a baseline model that always predicts the average score to compare the models against.
+- Compared the models using cross-validation to check the results were not because of one lucky split.
+- Answered the project questions and added the limitations and conclusion.
+- Wrote the README
+
 Sources
 - https://www.kaggle.com/datasets/lainguyn123/student-performance-factors/data - student performance factors dataset.
 - https://medium.com/@mahnoorsalman96/checking-for-missing-values-for-machine-learning-bb4c263a6555 – checking for missing values.
@@ -32,3 +66,12 @@ Sources
 - https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html - splitting data into training and testing sets.
 - https://medium.com/@srivastavashivansh8922/evaluating-model-performance-understanding-mae-mse-rmse-and-r%C2%B2-score-5516e10fe8d6 - MAE and R².
 - https://www.w3schools.com/python/python_ml_linear_regression.asp – understanding Linear Regression in Python.
+- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html - saving a DataFrame to a CSV file.
+- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html - removing duplicate rows.
+- https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html - calculating RMSE.
+- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html - calculating the average exam score for each category.
+- https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html - Decision Tree model.
+- https://scikit-learn.org/stable/modules/generated/sklearn.tree.plot_tree.html - plotting the Decision Tree.
+- https://scikit-learn.org/stable/modules/cross_validation.html - cross-validation.
+- https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html - Random Forest model and feature importance.
+- https://scikit-learn.org/stable/modules/generated/sklearn.dummy.DummyRegressor.html - baseline model.
